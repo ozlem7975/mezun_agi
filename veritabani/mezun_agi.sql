@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Anamakine: 127.0.0.1
--- Üretim Zamanı: 08 Ara 2026, 12:17:47
+-- Üretim Zamanı: 29 Ara 2026, 10:23:24
 -- Sunucu sürümü: 10.4.32-MariaDB
 -- PHP Sürümü: 8.0.30
 
@@ -36,14 +36,6 @@ CREATE TABLE `kullanicilar` (
   `olusturma_tarihi` timestamp NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_turkish_ci;
 
---
--- Tablo döküm verisi `kullanicilar`
---
-
-INSERT INTO `kullanicilar` (`id`, `ad_soyad`, `eposta`, `sifre`, `rol`, `olusturma_tarihi`) VALUES
-(1, 'Özlem Şakar', 'ozlemm7975@gmail.com', '$2y$10$f/BChCkMXxvdNQEEyVCKu.4jv4eY0q/SkFlpnti2d8jHmIi893pci', 'admin', '2026-12-08 09:41:40'),
-(2, 'melek şakar', 'melek777@gmail.com', '$2y$10$mnFy2qhQFlE5lfG19Oy6POZQ0Cy9rOgqUN3m1q0gdm9k9u2h8Nxl6', 'mezun', '2026-12-08 09:42:30');
-
 -- --------------------------------------------------------
 
 --
@@ -57,14 +49,6 @@ CREATE TABLE `kurumlar` (
   `sehir` varchar(80) DEFAULT NULL,
   `web_sitesi` varchar(200) DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_turkish_ci;
-
---
--- Tablo döküm verisi `kurumlar`
---
-
-INSERT INTO `kurumlar` (`id`, `kurum_adi`, `sektor`, `sehir`, `web_sitesi`) VALUES
-(1, 'Dicle elektrik', 'Enerji', 'Diyarbakır', 'https://example.com'),
-(2, 'ABC Yazılım', 'sektör Yazılım', 'Elazığ', NULL);
 
 -- --------------------------------------------------------
 
@@ -81,14 +65,6 @@ CREATE TABLE `mezun_profilleri` (
   `pozisyon` varchar(100) DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_turkish_ci;
 
---
--- Tablo döküm verisi `mezun_profilleri`
---
-
-INSERT INTO `mezun_profilleri` (`id`, `kullanici_id`, `kurum_id`, `bolum`, `mezuniyet_yili`, `pozisyon`) VALUES
-(1, 1, 2, 'Bilgisayar Programcılığı', '2024', 'Web Geliştirici'),
-(2, 2, 2, 'inşaat mühendisi', '2025', 'Yazılım Uzmanı');
-
 -- --------------------------------------------------------
 
 --
@@ -104,14 +80,6 @@ CREATE TABLE `staj_ilanlari` (
   `son_basvuru` date DEFAULT NULL,
   `olusturma_tarihi` timestamp NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_turkish_ci;
-
---
--- Tablo döküm verisi `staj_ilanlari`
---
-
-INSERT INTO `staj_ilanlari` (`id`, `kullanici_id`, `kurum_id`, `baslik`, `aciklama`, `son_basvuru`, `olusturma_tarihi`) VALUES
-(3, 1, 2, 'Web Geliştirme Stajyeri', 'yazılım teknikeri', '2026-12-30', '2026-12-08 09:53:06'),
-(4, 1, 1, 'elektrik Teknikeri Stajyeri', 'elektrik elekronik mühendisi', '2026-12-30', '2026-12-08 09:54:44');
 
 --
 -- Dökümü yapılmış tablolar için indeksler
@@ -154,25 +122,25 @@ ALTER TABLE `staj_ilanlari`
 -- Tablo için AUTO_INCREMENT değeri `kullanicilar`
 --
 ALTER TABLE `kullanicilar`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
 -- Tablo için AUTO_INCREMENT değeri `kurumlar`
 --
 ALTER TABLE `kurumlar`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
 -- Tablo için AUTO_INCREMENT değeri `mezun_profilleri`
 --
 ALTER TABLE `mezun_profilleri`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
 -- Tablo için AUTO_INCREMENT değeri `staj_ilanlari`
 --
 ALTER TABLE `staj_ilanlari`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
 -- Dökümü yapılmış tablolar için kısıtlamalar
