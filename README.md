@@ -1,5 +1,7 @@
 # Mezun Bilgi ve Kariyer Ağı
 
+Bu proje Dicle Üniversitesi Ergani MYO 2026-2027 Güz Dönemi İnternet Programcılığı 2 dersi kapsamında gerçekleştirilmiştir.
+
 Mezun öğrencilerin çalıştıkları kurumları paylaşabildiği ve staj ilanı açabildiği PHP/MySQL portalı.
 
 - **Üniversite:** T.C. Dicle Üniversitesi - Ergani Meslek Yüksekokulu
