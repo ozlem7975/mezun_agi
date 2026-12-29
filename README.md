@@ -23,8 +23,7 @@ Mezun öğrencilerin çalıştıkları kurumları paylaşabildiği ve staj ilan�
 10. [Proje Yapısı](#proje-yapısı)
 
 ## Canlı Demo
-
-Proje adresi: (yayınlandıktan sonra eklenecek)
+Projenin canlı haline buradan ulaşabilirsiniz: [Mezun Ağı](http://mezunagi.nfy.fyi)
 
 ## Özellikler
 
